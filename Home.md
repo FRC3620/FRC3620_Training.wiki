@@ -1,3 +1,8 @@
 Welcome to the FRC3620_Training wiki!
 
-Here's the help for [[Lesson 2]].
+Lesson 1:
+* [Slide deck](Lesson%201.pdf)
+
+Lesson 2:
+* [Slide deck](Lesson%202.pdf)
+* [[Some help for Lesson 2|Lesson 2]].
