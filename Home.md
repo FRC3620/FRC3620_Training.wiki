@@ -5,4 +5,4 @@ Lesson 1:
 
 Lesson 2:
 * [Slide deck](Lesson%202.pdf)
-* [[Some help for Lesson 2|Lesson 2]].
+* [[Some help for Lesson 2|Lesson 2 Help]].
