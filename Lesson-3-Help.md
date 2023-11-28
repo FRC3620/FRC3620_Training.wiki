@@ -53,12 +53,12 @@ Declare a member variable:
   public static PropellorSubsystem propellorSubsystem;
 ```
 
-Add a line to the makeSubsystems() method:
+Add a line to the existing makeSubsystems() method:
 ```
     propellorSubsystem = new PropellorSubsystem();
 ```
 
-Add a line to the setupSmartDashboardCommands() method:
+Add a line to the existing setupSmartDashboardCommands() method:
 ```
   SmartDashboard.putData(new RunPropellorCommand());
 ```
