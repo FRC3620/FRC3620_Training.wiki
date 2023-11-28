@@ -1,0 +1,64 @@
+### Create PropellorSubsystem.java.
+
+After creating the subsystem, declare a member variable:
+```
+  Spark propellorMotor;
+```
+
+Assign the member variable inside the existing constructor:
+```
+  /** Creates a new PropellorSubsystem. */
+  public PropellorSubsystem() {
+    propellorMotor = new Spark(1);
+  }
+``` 
+
+Create a spinPropellor method:
+```
+  public void spinPropellor(double power) {
+    propellorMotor.set(power);
+    SmartDashboard.putNumber("propellor.power", power);
+  }
+```
+
+### Create SpinPropellorCommand.java.
+
+After creating the file, add a line to the existing constructor to add the PropellerSubsystem as a requirement:
+```
+  public RunPropellorCommand() {
+    // Use addRequirements() here to declare subsystem dependencies.
+    addRequirements(RobotContainer.propellorSubsystem);
+  }
+```
+
+Add a line to the existing execute() method to call the spinPropellor for half power:
+```
+  public void execute() {
+    RobotContainer.propellorSubsystem.spinPropellor(0.5);
+  }
+```
+
+Add a line to the existing end() method to call the spinPropellor() method for zero power:
+```
+  public void end(boolean interrupted) {
+    RobotContainer.propellorSubsystem.spinPropellor(0);
+  }
+```
+
+### Modify RobotContainer.java
+
+Declare a member variable:
+```
+  // subsystems here
+  public static PropellorSubsystem propellorSubsystem;
+```
+
+Add a line to the makeSubsystems() method:
+```
+    propellorSubsystem = new PropellorSubsystem();
+```
+
+Add a line to the setupSmartDashboardCommands() method:
+```
+  SmartDashboard.putData(new RunPropellorCommand());
+```
