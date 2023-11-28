@@ -21,7 +21,7 @@ Create a spinPropellor method:
   }
 ```
 
-### Create SpinPropellorCommand.java.
+### Create RunPropellorCommand.java.
 
 After creating the file, add a line to the existing constructor to add the PropellerSubsystem as a requirement:
 ```
