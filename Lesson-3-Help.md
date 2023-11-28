@@ -1,4 +1,11 @@
-### Create PropellorSubsystem.java.
+<!---
+render this to pdf with
+pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-3-Help.pdf Lesson-3-Help.md
+-->
+
+# Lesson 3 Help
+
+## Create PropellorSubsystem.java.
 
 After creating the subsystem, declare a member variable:
 ```
@@ -21,7 +28,7 @@ Create a spinPropellor method:
   }
 ```
 
-### Create RunPropellorCommand.java.
+## Create RunPropellorCommand.java.
 
 After creating the file, add a line to the existing constructor to add the PropellerSubsystem as a requirement:
 ```
@@ -45,7 +52,7 @@ Add a line to the existing end() method to call the spinPropellor() method for z
   }
 ```
 
-### Modify RobotContainer.java
+## Modify RobotContainer.java
 
 Declare a member variable:
 ```
