@@ -6,3 +6,6 @@ Lesson 1:
 Lesson 2:
 * [Slide deck](Lesson%202.pdf)
 * [[Some help for Lesson 2|Lesson 2 Help]].
+
+Lesson 3:
+* [[Some help for Lesson 3|Lesson 3 Help]].
