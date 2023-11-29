@@ -7,7 +7,29 @@ pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-3-Help.pdf Le
 
 ## Create PropellorSubsystem.java.
 
-After creating the subsystem, declare a member variable:
+## Create RunPropellorCommand.java.
+
+## Modify RobotContainer.java
+
+Declare a member variable:
+```
+  // subsystems here
+  public static PropellorSubsystem propellorSubsystem;
+```
+
+Add a line to the existing makeSubsystems() method:
+```
+    propellorSubsystem = new PropellorSubsystem();
+```
+
+Add a line to the existing setupSmartDashboardCommands() method:
+```
+  SmartDashboard.putData(new RunPropellorCommand());
+```
+
+## Modify PropellorSubsystem.java.
+
+Declare a member variable:
 ```
   Spark propellorMotor;
 ```
@@ -28,7 +50,7 @@ Create a spinPropellor method:
   }
 ```
 
-## Create RunPropellorCommand.java.
+## Modify RunPropellorCommand.java.
 
 After creating the file, add a line to the existing constructor to add the PropellerSubsystem as a requirement:
 ```
@@ -50,22 +72,4 @@ Add a line to the existing end() method to call the spinPropellor() method for z
   public void end(boolean interrupted) {
     RobotContainer.propellorSubsystem.spinPropellor(0);
   }
-```
-
-## Modify RobotContainer.java
-
-Declare a member variable:
-```
-  // subsystems here
-  public static PropellorSubsystem propellorSubsystem;
-```
-
-Add a line to the existing makeSubsystems() method:
-```
-    propellorSubsystem = new PropellorSubsystem();
-```
-
-Add a line to the existing setupSmartDashboardCommands() method:
-```
-  SmartDashboard.putData(new RunPropellorCommand());
 ```
