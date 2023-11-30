@@ -27,9 +27,9 @@ Add a line to the existing setupSmartDashboardCommands() method:
   SmartDashboard.putData(new RunPropellorCommand());
 ```
 
-## Fill out the PropellorSubsystem class:
+## Modify PropellorSubsystem.java.
 
-After creating the subsystem, declare a member variable:
+Declare a member variable:
 ```
   Spark propellorMotor;
 ```
@@ -52,7 +52,7 @@ Create a spinPropellor method:
 
 ## Fill out the RunPropellorCommand class:
 
-After creating the file, add a line to the existing constructor to add the PropellorSubsystem as a requirement:
+Add a line to the existing constructor to add the PropellorSubsystem as a requirement:
 ```
   public RunPropellorCommand() {
     // Use addRequirements() here to declare subsystem dependencies.
@@ -73,6 +73,7 @@ Add a line to the existing end() method to call the spinPropellor() method for z
     RobotContainer.propellorSubsystem.spinPropellor(0);
   }
 ```
+<div style="page-break-after: always"></div> \newpage
 
 ## A Better RunPropellorCommand
 
