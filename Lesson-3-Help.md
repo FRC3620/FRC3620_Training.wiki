@@ -7,6 +7,28 @@ pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-3-Help.pdf Le
 
 ## Create PropellorSubsystem.java.
 
+## Create RunPropellorCommand.java.
+
+## Modify RobotContainer.java
+
+Declare a member variable:
+```
+  // subsystems here
+  public static PropellorSubsystem propellorSubsystem;
+```
+
+Add a line to the existing makeSubsystems() method:
+```
+    propellorSubsystem = new PropellorSubsystem();
+```
+
+Add a line to the existing setupSmartDashboardCommands() method:
+```
+  SmartDashboard.putData(new RunPropellorCommand());
+```
+
+## Fill out the PropellorSubsystem class:
+
 After creating the subsystem, declare a member variable:
 ```
   Spark propellorMotor;
@@ -28,9 +50,9 @@ Create a spinPropellor method:
   }
 ```
 
-## Create RunPropellorCommand.java.
+## Fill out the RunPropellorCommand class:
 
-After creating the file, add a line to the existing constructor to add the PropellerSubsystem as a requirement:
+After creating the file, add a line to the existing constructor to add the PropellorSubsystem as a requirement:
 ```
   public RunPropellorCommand() {
     // Use addRequirements() here to declare subsystem dependencies.
@@ -52,20 +74,37 @@ Add a line to the existing end() method to call the spinPropellor() method for z
   }
 ```
 
-## Modify RobotContainer.java
+## A Better RunPropellorCommand
 
-Declare a member variable:
+Add a member variable to RunPropellorCommand:
 ```
-  // subsystems here
-  public static PropellorSubsystem propellorSubsystem;
-```
-
-Add a line to the existing makeSubsystems() method:
-```
-    propellorSubsystem = new PropellorSubsystem();
+  double savedPower;
 ```
 
-Add a line to the existing setupSmartDashboardCommands() method:
+Change the constructor for RunPropellorCommand:
 ```
-  SmartDashboard.putData(new RunPropellorCommand());
+  public RunPropellorCommand(double power) {
+```
+
+Add a line to the constructor for RunPropellorCommand:
+```
+    savedPower = power;
+```
+
+Change the line in the execute() method for RunPropellorCommand:
+```
+    RobotContainer.propellorSubsystem.spinPropellor(savedPower);
+```
+
+Change the setupSmartDashboardCommands() method in RobotContainer.
+```
+    SmartDashboard.putData(new RunPropellorCommand(0.4));
+```
+
+## Joysticks
+
+Add this code to the configureButtonBindings() method in RobotContainer.
+```
+    Trigger button1 = new JoystickButton(driverJoystick, 1);
+    button1.whileTrue(new RunPropellorCommand(-0.2));
 ```
