@@ -60,7 +60,7 @@ Add a line to the existing constructor to add the PropellorSubsystem as a requir
   }
 ```
 
-Add a line to the existing execute() method to call the spinPropellor for half power:
+Add a line to the existing execute() method to call the spinPropellor() method for half power:
 ```
   public void execute() {
     RobotContainer.propellorSubsystem.spinPropellor(0.5);
