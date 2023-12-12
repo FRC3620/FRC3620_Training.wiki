@@ -1,9 +1,4 @@
-<!---
-render this to pdf with
-pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-4-Help.pdf Lesson-4-Help.md
--->
-
-# Lesson 4 Help
+# Lesson 4 Exercises
 
 ## Add a timer to the RunPropellorCommand.
 

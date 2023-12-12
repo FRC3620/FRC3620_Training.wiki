@@ -1,9 +1,4 @@
-<!---
-render this to pdf with
-pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-3-Help.pdf Lesson-3-Help.md
--->
-
-# Lesson 3 Help
+# Lesson 3 Exercises
 
 ## Create PropellorSubsystem.java.
 
