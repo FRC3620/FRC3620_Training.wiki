@@ -5,7 +5,16 @@ Lesson 1:
 
 Lesson 2:
 * [Slide deck](Lesson%202.pdf)
-* [[Some help for Lesson 2|Lesson 2 Help]].
+* [[Exercises for Lesson 2|Lesson 2 Exercises]].
 
 Lesson 3:
-* [[Some help for Lesson 3|Lesson 3 Help]].
+* [Slide deck](Lesson%203.pdf)
+* [[Exercises for Lesson 3|Lesson 3 Exercises]].
+
+Lesson 4:
+* [Slide deck](Lesson%204.pdf)
+* [[Exercises for Lesson 4|Lesson 4 Exercises]].
+
+Lesson 5:
+* [Slide deck](Lesson%203.pdf)
+* [[Exercises for Lesson 5|Lesson 5 Exercises]].
