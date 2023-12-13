@@ -10,7 +10,7 @@ Inside the setupSmartDashboardCommands() method, put code to add commands to the
         new WaitCommand(2.0)));
 ```
 
-How long it will it take to run? Try it.
+How long it will it take to run? Try it in the simulator.
 
 Add this to the setupSmartDashboardCommands() method:
 ```
@@ -32,11 +32,11 @@ Add this to the setupSmartDashboardCommands() method:
         new WaitCommand(2.0)));
 ```
 
-How long it will it take for each of these to run? Try it.
+How long it will it take for each of these to run? Try it in the simulator.
 
 ## Let's do propellor stuff.
 
-### Create RunPropellorForeverCommand.java.
+### Create a Command named RunPropellorForeverCommand.java.
 
 ### Fill out the RunPropellorForeverCommand (it will be very similar to your RunPropellorCommand, without the timer):
 
@@ -53,7 +53,7 @@ Change the constructor for RunPropellorForeverCommand to accept a power, save it
   }
 ```
 
-Add a line in the existing() method for RunPropellorForeverCommand:
+Add a line in the existing execute() method for RunPropellorForeverCommand:
 ```
     RobotContainer.propellorSubsystem.spinPropellor(savedPower);
 ```
@@ -65,7 +65,7 @@ Add a line to the existing end() method to call the spinPropellor() method for z
   }
 ```
 
-Change the setupSmartDashboardCommands() method in RobotContainer.
+Add a line to the setupSmartDashboardCommands() method in RobotContainer.
 ```
     SmartDashboard.putData(new RunPropellorForeverCommand());
 ```
@@ -94,7 +94,7 @@ Add to the setupSmartDashboardCommands() method in RobotContainer.
     ));
 ```
 
-How long it will it take for each of these to run? Try it.
+How long it will it take for each of these to run? Try it in the simulator.
 
 ### Another way
 
@@ -104,7 +104,4 @@ Add to the setupSmartDashboardCommands() method in RobotContainer.
 
 ```
 
-How long it will it take for each of these to run? Try it.
-
-
-
+How long it will it take for each of these to run? Try it in the simulator.
