@@ -6,3 +6,5 @@ pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-3-Exercises.p
 pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-4-Exercises.pdf Lesson-4-Exercises.md
 
 pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-5-Exercises.pdf Lesson-5-Exercises.md
+
+pandoc -V papersize:letter -V geometry:margin=.5in --output Lesson-6-Exercises.pdf Lesson-6-Exercises.md

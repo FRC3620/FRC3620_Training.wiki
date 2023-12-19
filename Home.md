@@ -16,5 +16,9 @@ Lesson 4:
 * [[Exercises for Lesson 4|Lesson 4 Exercises]].
 
 Lesson 5:
-* [Slide deck](Lesson%203.pdf)
+* [Slide deck](Lesson%205.pdf)
 * [[Exercises for Lesson 5|Lesson 5 Exercises]].
+
+Lesson 6:
+* [Slide deck](Lesson%206.pdf)
+* [[Exercises for Lesson 6|Lesson 6 Exercises]].
