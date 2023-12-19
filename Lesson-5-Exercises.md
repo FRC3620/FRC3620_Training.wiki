@@ -67,7 +67,7 @@ Add a line to the existing end() method to call the spinPropellor() method for z
 
 Add a line to the setupSmartDashboardCommands() method in RobotContainer.
 ```
-    SmartDashboard.putData(new RunPropellorForeverCommand());
+    SmartDashboard.putData(new RunPropellorForeverCommand(0.6));
 ```
 
 How long does your new RunPropellorForeverCommand run?
